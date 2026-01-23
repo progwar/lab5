@@ -35,7 +35,7 @@ if __name__ == '__main__':
             workers.append(worker)
             # Отсортировать список в случае необходимости.
             if len(workers) > 1:
-                workers.sort(key = lambda item: item.get('name', ''))
+                workers.sort(key=lambda item: item.get('name', ''))
 
         elif command == 'list':
             # Заголовок таблицы.
